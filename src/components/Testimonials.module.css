@@ -1,0 +1,115 @@
+.section {
+  padding: var(--space-24) var(--space-6);
+  background: var(--color-white);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--space-16);
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+
+.title {
+  font-size: clamp(1.8rem, 4vw, var(--font-size-5xl));
+  font-weight: 900;
+  color: var(--color-black);
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-4);
+}
+
+.accent {
+  color: var(--color-primary);
+}
+
+.sub {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.card {
+  background: var(--color-gray-50);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  border: 1px solid var(--color-border);
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.quoteIcon {
+  color: var(--color-red-300);
+  margin-bottom: var(--space-4);
+}
+
+.quote {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-800);
+  line-height: 1.75;
+  margin-bottom: var(--space-6);
+  font-style: italic;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-red-500), var(--color-red-700));
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-xs);
+  font-weight: 800;
+  flex-shrink: 0;
+  letter-spacing: 0.05em;
+}
+
+.name {
+  font-weight: 700;
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-800);
+}
+
+.role {
+  font-size: var(--font-size-xs);
+  color: var(--color-gray-400);
+  margin-top: 2px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+}

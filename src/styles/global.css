@@ -1,0 +1,113 @@
+/* ============================================================
+   CSS Reset + Design Tokens
+   ============================================================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root {
+  /* Reds */
+  --color-red-50:  #fff0f0;
+  --color-red-100: #ffd6d6;
+  --color-red-200: #ffaaaa;
+  --color-red-300: #ff7070;
+  --color-red-400: #ff3c3c;
+  --color-red-500: #e62222;
+  --color-red-600: #c0392b;
+  --color-red-700: #96231a;
+  --color-red-800: #6e1310;
+  --color-red-900: #3d0a08;
+
+  /* Neutrals */
+  --color-white:   #ffffff;
+  --color-gray-50: #fafafa;
+  --color-gray-100:#f4f4f4;
+  --color-gray-200:#e8e8e8;
+  --color-gray-400:#9e9e9e;
+  --color-gray-600:#555555;
+  --color-gray-800:#222222;
+  --color-black:   #0d0d0d;
+
+  /* Semantic */
+  --color-primary:        var(--color-red-600);
+  --color-primary-hover:  var(--color-red-700);
+  --color-primary-light:  var(--color-red-400);
+  --color-bg:             var(--color-white);
+  --color-text:           var(--color-gray-800);
+  --color-text-muted:     var(--color-gray-600);
+  --color-border:         var(--color-gray-200);
+
+  /* Spacing */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Typography */
+  --font-size-xs:   0.75rem;
+  --font-size-sm:   0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg:   1.125rem;
+  --font-size-xl:   1.25rem;
+  --font-size-2xl:  1.5rem;
+  --font-size-3xl:  1.875rem;
+  --font-size-4xl:  2.25rem;
+  --font-size-5xl:  3rem;
+  --font-size-6xl:  3.75rem;
+
+  /* Radius */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.16);
+  --shadow-red: 0 8px 32px rgba(192,57,43,0.35);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
